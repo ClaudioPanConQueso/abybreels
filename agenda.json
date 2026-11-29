@@ -92,17 +92,25 @@
       "comment": "¿Todavía hosteás en tu PC? 😅 Contanos 👇"
     },
     {
+      "id": "tps",
+      "video": "AByB_Host_TPS.mp4",
+      "enabled": true,
+      "caption": "¿Ping bajo y aun así hay lag? 🎮 Puede ser el TPS: las veces por segundo que el servidor actualiza el juego. Si el procesador no llega a tiempo, todo se siente lento. Contanos cuántos jugadores esperás y te ayudamos a elegir. abybhost.online #AByBHost #Minecraft #HostingArgentino #ServidoresDeJuegos #Lag",
+      "comment": "¿Alguna vez tuviste buen ping y lag igual? Contanos 👇",
+      "instagram": "2026-11-29T10:00:00-03:00"
+    },
+    {
       "id": "barato",
       "video": "AByB_Host_barato.mp4",
       "caption": "¿Pagás por cosas que no usás en tu hosting? 💸 Barato de verdad es precio claro y sin extras. Desde $600 ARS por mes, atención por WhatsApp o Discord. abybhost.online #AByBHost #HostingBarato #HostingArgentino #ServidoresDeJuegos #Argentina",
-      "instagram": "2026-11-29T10:00:00-03:00",
+      "instagram": "2026-11-29T18:00:00-03:00",
       "comment": "¿Qué es lo que más te molesta de tu hosting: el precio o los límites? 👇"
     },
     {
       "id": "servicios",
       "video": "AByB_Host_servicios.mp4",
       "caption": "¿Qué querés alojar? Elegí tu servicio 🎮 Servidores de juego (SCP: SL, CS 1.6, CS:Source), Minecraft, bots de Discord (Node.js y Python) o un servicio personalizado. Desde $600 ARS por mes. abybhost.online #AByBHost #HostingArgentino #Minecraft #BotsDeDiscord #ServidoresDeJuegos",
-      "instagram": "2026-11-29T18:00:00-03:00",
+      "instagram": "2026-11-30T10:00:00-03:00",
       "comment": "¿Qué querés alojar? Contanos 👇"
     }
   ]
