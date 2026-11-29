@@ -1,0 +1,73 @@
+    if sk=='hookA':
+        e=ease(lt/.5);y=int(430+(1-e)*60)
+        rr(d,(520,y,1010,y+330),(13,26,52),outline=LINE,r=22,w=2);d.text((545,y+40),'SLOTS DEL SERVIDOR',font=F(26,'ExtraBold'),fill=BLUE,anchor='lm')
+        d.text((765,y+160),'20',font=F(130,'ExtraBold'),fill=WHITE,anchor='mm');rr(d,(585,y+235,945,y+300),(18,40,80),outline=BLUE,r=16,w=2);d.text((765,y+268),'LUGARES',font=F(32,'ExtraBold'),fill=BLUE,anchor='mm')
+        pill(d,L['disp'] if L else '',1630,GREEN,44)
+    elif sk=='hookB':
+        e=ease(lt/.4);y=int(390-(1-e)*40)
+        rr(d,(90,y,990,y+390),(10,20,44),outline=(40,64,110),r=24,w=3)
+        d.rounded_rectangle((110,y+16,110+int(760*min(1,lt/1.2)),y+22),3,fill=GREEN)
+        d.text((540,y+135),'TENÉS 20 SLOTS',font=F(96,'ExtraBold'),fill=GREEN,anchor='mm');d.text((540,y+265),'PERO SE TRABA',font=F(96,'ExtraBold'),fill=WHITE,anchor='mm')
+        d.text((540,y+420),'EJEMPLO ILUSTRATIVO',font=F(22,'Bold'),fill=GRAY,anchor='mm')
+        e2=ease((lt-.5)/.4)
+        if e2>0:
+            yy=int(y+450+(1-e2)*40)
+            rr(d,(110,yy,520,yy+140),(13,26,52),outline=(46,120,100),r=18,w=2);d.text((140,yy+30),'SLOTS',font=F(26,'ExtraBold'),fill=GREEN);d.text((140,yy+72),'20 LUGARES',font=F(40,'Bold'),fill=WHITE);bars(d,140,yy+112,5,5,GREEN,w_=36)
+            rr(d,(560,yy,970,yy+140),(13,26,52),outline=ORANGE,r=18,w=2);d.text((590,yy+30),'RENDIMIENTO',font=F(26,'ExtraBold'),fill=ORANGE);d.text((590,yy+72),'BAJO',font=F(40,'Bold'),fill=WHITE);bars(d,590,yy+112,5,2,ORANGE,w_=36)
+        pill(d,'¿Por qué?',1560,WHITE,54)
+    elif sk in('dial','res'):
+        tps='review' if (L and L['id'] in('d1',)) or (sk=='dial' and L is None and t<LINES[2]['t0']+2) else 'low'
+        if L and L['id']=='d1': tps='review'
+        e=ease(lt/.5);status_panel(d,int(400-(1-e)*50),tps)
+        if L: subtitle(d,L['who'],L['disp'])
+    elif sk=='g1':
+        diag_title(d);e=ease(lt/.5);y=int(500+(1-e)*50);dur=max(1,s['ls'][0]['d'])
+        rr(d,(100,y,980,y+390),CARD,outline=(46,80,150),r=24,w=3)
+        d.text((140,y+42),'SLOTS',font=F(40,'ExtraBold'),fill=BLUE,anchor='lm');d.text((300,y+44),'LUGARES PARA JUGADORES',font=F(26,'Bold'),fill=GRAY,anchor='lm')
+        cnt=int(20*ease((lt-.3)/(dur*.45)));cw,chh,gp=70,70,12;x0=(W-(10*cw+9*gp))//2
+        for i in range(20):
+            r_,c_=divmod(i,10);xx=x0+c_*(cw+gp);yy=y+95+r_*(chh+gp)
+            if i<cnt: rr(d,(xx,yy,xx+cw,yy+chh),(40,70,140),outline=BLUE,r=12,w=2);d.ellipse((xx+22,yy+12,xx+cw-22,yy+34),fill=BLUE);d.rounded_rectangle((xx+16,yy+38,xx+cw-16,yy+chh-10),8,fill=BLUE)
+            else: rr(d,(xx,yy,xx+cw,yy+chh),(24,38,72),outline=(44,60,100),r=12,w=2)
+        d.text((540,y+350),str(cnt)+' / 20',font=F(52,'ExtraBold'),fill=WHITE,anchor='mm')
+        e2=ease((lt-dur*.5)/.5)
+        if e2>0:
+            yy=int(y+430+(1-e2)*40);rr(d,(100,yy,980,yy+250),CARD,outline=LINE,r=24,w=2)
+            rr(d,(140,yy+40,520,yy+200),(18,60,50),outline=GREEN,r=18,w=3);d.text((330,yy+85),'CABEN',font=F(30,'ExtraBold'),fill=GREEN,anchor='mm');d.text((330,yy+150),'20',font=F(64,'ExtraBold'),fill=WHITE,anchor='mm')
+            rr(d,(560,yy+40,940,yy+200),(60,50,20),outline=(255,200,80),r=18,w=3);d.text((750,yy+85),'RINDEN',font=F(30,'ExtraBold'),fill=(255,200,80),anchor='mm');d.text((750,yy+150),'?',font=F(64,'ExtraBold'),fill=WHITE,anchor='mm')
+        if L: subtitle(d,L['who'],L['disp'],1480)
+    elif sk=='g2':
+        diag_title(d);e=ease(lt/.5);y=int(500+(1-e)*50);dur=max(1,s['ls'][0]['d'])
+        rr(d,(100,y,980,y+560),CARD,outline=(46,80,150),r=24,w=3)
+        d.text((140,y+42),'RECURSOS DEL SERVIDOR',font=F(36,'ExtraBold'),fill=WHITE,anchor='lm')
+        SEG=[('JUGADORES',BLUE,(.30,.25)),('MODS',(220,175,90),(.35,.30)),('PLUGINS',GREEN,(.20,.30))]
+        for bi,(nm,y0) in enumerate((('RAM',y+130),('CPU',y+260))):
+            d.text((140,y0-8),nm,font=F(30,'ExtraBold'),fill=BLUE,anchor='lm');rr(d,(140,y0+20,940,y0+80),(24,38,72),r=14)
+            x=140;tot=0
+            for si,(sn,sc,fr) in enumerate(SEG):
+                prog=ease((lt-.4-si*dur*.22)/(dur*.2));wd=int(800*fr[bi]*prog);tot+=fr[bi]*prog
+                if wd>6: rr(d,(x,y0+20,x+wd,y0+80),sc,r=10);x+=wd
+            d.text((940,y0-8),str(int(tot*100))+'%',font=F(30,'ExtraBold'),fill=WHITE,anchor='rm')
+        for j,(sn,sc,_) in enumerate(SEG):
+            xx=150+j*290;d.rounded_rectangle((xx,y+450,xx+22,y+472),5,fill=sc);d.text((xx+34,y+461),sn,font=F(24,'Bold'),fill=GRAY,anchor='lm')
+        d.text((540,y+525),'EJEMPLO ILUSTRATIVO',font=F(20,'Bold'),fill=GRAY,anchor='mm')
+        if L: subtitle(d,L['who'],L['disp'],1480)
+    elif sk=='g3':
+        diag_title(d);e=ease(lt/.5);y=int(500+(1-e)*50);dur=max(1,s['ls'][0]['d']);k=ease((lt-.4)/(dur*.4))
+        rr(d,(100,y,980,y+390),CARD,outline=ORANGE if k>.6 else LINE,r=24,w=3)
+        d.text((140,y+42),'SLOTS: 12 / 20',font=F(40,'ExtraBold'),fill=WHITE,anchor='lm')
+        cw,chh,gp=70,70,12;x0=(W-(10*cw+9*gp))//2
+        for i in range(20):
+            r_,c_=divmod(i,10);xx=x0+c_*(cw+gp);yy=y+95+r_*(chh+gp)
+            if i<12: rr(d,(xx,yy,xx+cw,yy+chh),(40,70,140),outline=BLUE,r=12,w=2);d.ellipse((xx+22,yy+12,xx+cw-22,yy+34),fill=BLUE);d.rounded_rectangle((xx+16,yy+38,xx+cw-16,yy+chh-10),8,fill=BLUE)
+            else: rr(d,(xx,yy,xx+cw,yy+chh),(24,38,72),outline=(ORANGE if k>.6 else (44,60,100)),r=12,w=2)
+        d.text((540,y+350),'LIBRES, PERO SIN RECURSOS' if k>.6 else '8 LIBRES',font=F(34,'ExtraBold'),fill=ORANGE if k>.6 else GRAY,anchor='mm')
+        e2=ease((lt-.5)/.5);yy=int(y+430+(1-e2)*40)
+        if e2>0:
+            rr(d,(100,yy,980,yy+260),CARD,outline=ORANGE,r=24,w=3);d.text((140,yy+44),'RAM Y CPU',font=F(34,'ExtraBold'),fill=ORANGE,anchor='lm')
+            rr(d,(140,yy+90,940,yy+140),(24,38,72),r=14);rr(d,(140,yy+90,140+int(800*min(1,0.3+0.7*k)),yy+140),ORANGE,r=14)
+            d.text((940,yy+190),'AL LÍMITE' if k>.6 else 'SUBIENDO',font=F(40,'ExtraBold'),fill=ORANGE,anchor='rm');d.text((140,yy+190),'SE TRABA ANTES DE LLENARSE',font=F(26,'Bold'),fill=GRAY,anchor='lm')
+        if L: subtitle(d,L['who'],L['disp'],1480)
+    elif sk=='cta':
+        e=ease(lt/.5);cta_card(d,int(380-(1-e)*40))
+        if L: subtitle(d,L['who'],L['disp'],1540)
