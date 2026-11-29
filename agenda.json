@@ -112,6 +112,14 @@
       "caption": "¿Qué querés alojar? Elegí tu servicio 🎮 Servidores de juego (SCP: SL, CS 1.6, CS:Source), Minecraft, bots de Discord (Node.js y Python) o un servicio personalizado. Desde $600 ARS por mes. abybhost.online #AByBHost #HostingArgentino #Minecraft #BotsDeDiscord #ServidoresDeJuegos",
       "instagram": "2026-11-30T10:00:00-03:00",
       "comment": "¿Qué querés alojar? Contanos 👇"
+    },
+    {
+      "id": "ddos",
+      "video": "AByB_Host_DDoS.mp4",
+      "enabled": true,
+      "caption": "¿Servidor encendido pero nadie puede entrar? 🎮 Puede ser un ataque DDoS: muchísimos dispositivos mandan tráfico falso y llenan la conexión. Antes de contratar un hosting, preguntá si filtra el tráfico malicioso. Consultanos qué incluye cada servicio por WhatsApp o Discord. abybhost.online #AByBHost #DDoS #HostingArgentino #ServidoresDeJuegos #Gamers",
+      "comment": "¿Te pasó alguna vez que el server se cayó de golpe? Contanos 👇",
+      "instagram": "2026-11-30T18:00:00-03:00"
     }
   ]
 }
