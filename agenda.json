@@ -120,6 +120,22 @@
       "caption": "¿Servidor encendido pero nadie puede entrar? 🎮 Puede ser un ataque DDoS: muchísimos dispositivos mandan tráfico falso y llenan la conexión. Antes de contratar un hosting, preguntá si filtra el tráfico malicioso. Consultanos qué incluye cada servicio por WhatsApp o Discord. abybhost.online #AByBHost #DDoS #HostingArgentino #ServidoresDeJuegos #Gamers",
       "comment": "¿Te pasó alguna vez que el server se cayó de golpe? Contanos 👇",
       "instagram": "2026-11-30T18:00:00-03:00"
+    },
+    {
+      "id": "slots",
+      "video": "AByB_Host_Slots.mp4",
+      "enabled": true,
+      "caption": "¿Cuántos jugadores aguanta tu server? 🎮 Los slots son los lugares, pero cada jugador, mod y plugin suma RAM y CPU. Si los recursos no alcanzan, se traba antes de llenarse. Contanos cuántos jugadores esperás y te ayudamos a elegir. abybhost.online #AByBHost #Slots #HostingArgentino #ServidoresDeJuegos #Minecraft",
+      "comment": "¿Cuántos jugadores juegan en tu server? Contanos 👇",
+      "instagram": "2026-12-01T10:00:00-03:00"
+    },
+    {
+      "id": "backup",
+      "video": "AByB_Host_Backup.mp4",
+      "enabled": true,
+      "caption": "¿Tenés backup de tu servidor? 💾 Un backup es una copia de seguridad: si algo se rompe, restaurás y volvés a un punto donde todo andaba bien. Conviene tener varias copias y alguna en otro lugar. Antes de contratar, preguntá si ofrecen backups. abybhost.online #AByBHost #Backup #HostingArgentino #ServidoresDeJuegos #Gamers",
+      "comment": "¿Alguna vez perdiste un mundo o un servidor por no tener backup? 😅👇",
+      "instagram": "2026-12-01T18:00:00-03:00"
     }
   ]
 }
