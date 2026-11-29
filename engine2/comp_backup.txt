@@ -1,0 +1,70 @@
+    if sk=='hookA':
+        e=ease(lt/.5);y=int(430+(1-e)*60)
+        rr(d,(520,y,1010,y+330),(13,26,52),outline=LINE,r=22,w=2);d.text((545,y+40),'ARCHIVOS DEL MUNDO',font=F(26,'ExtraBold'),fill=BLUE,anchor='lm')
+        d.text((765,y+160),'ERROR',font=F(84,'ExtraBold'),fill=ORANGE,anchor='mm');rr(d,(585,y+235,945,y+300),(70,28,28),outline=ORANGE,r=16,w=2);d.text((765,y+268),'NO SE PUEDE ABRIR',font=F(28,'ExtraBold'),fill=ORANGE,anchor='mm')
+        pill(d,L['disp'] if L else '',1630,GREEN,44)
+    elif sk=='hookB':
+        e=ease(lt/.4);y=int(390-(1-e)*40)
+        rr(d,(90,y,990,y+390),(10,20,44),outline=(40,64,110),r=24,w=3)
+        d.rounded_rectangle((110,y+16,110+int(760*min(1,lt/1.2)),y+22),3,fill=GREEN)
+        d.text((540,y+135),'SIN BACKUP',font=F(112,'ExtraBold'),fill=GREEN,anchor='mm');d.text((540,y+265),'SE PIERDE TODO',font=F(84,'ExtraBold'),fill=WHITE,anchor='mm')
+        d.text((540,y+420),'EJEMPLO ILUSTRATIVO',font=F(22,'Bold'),fill=GRAY,anchor='mm')
+        e2=ease((lt-.5)/.4)
+        if e2>0:
+            yy=int(y+450+(1-e2)*40)
+            rr(d,(110,yy,520,yy+140),(13,26,52),outline=ORANGE,r=18,w=2);d.text((140,yy+30),'MUNDO',font=F(26,'ExtraBold'),fill=ORANGE);d.text((140,yy+72),'DAÑADO',font=F(40,'Bold'),fill=WHITE);bars(d,140,yy+112,5,1,ORANGE,w_=36)
+            rr(d,(560,yy,970,yy+140),(13,26,52),outline=ORANGE,r=18,w=2);d.text((590,yy+30),'BACKUP',font=F(26,'ExtraBold'),fill=ORANGE);d.text((590,yy+72),'NINGUNO',font=F(40,'Bold'),fill=WHITE);bars(d,590,yy+112,5,0,ORANGE,w_=36)
+        pill(d,'¿Y ahora?',1560,WHITE,54)
+    elif sk in('dial','res'):
+        tps='review' if (L and L['id'] in('d1',)) or (sk=='dial' and L is None and t<LINES[2]['t0']+2) else 'low'
+        if L and L['id']=='d1': tps='review'
+        e=ease(lt/.5);status_panel(d,int(400-(1-e)*50),tps)
+        if L: subtitle(d,L['who'],L['disp'])
+    elif sk=='g1':
+        diag_title(d);e=ease(lt/.5);y=int(500+(1-e)*50);dur=max(1,s['ls'][0]['d'])
+        rr(d,(100,y,980,y+500),CARD,outline=(46,80,150),r=24,w=3)
+        d.text((140,y+42),'COPIA DE SEGURIDAD',font=F(36,'ExtraBold'),fill=GREEN,anchor='lm')
+        rr(d,(140,y+100,480,y+400),(13,26,52),outline=BLUE,r=18,w=3);d.text((310,y+130),'SERVIDOR',font=F(26,'ExtraBold'),fill=BLUE,anchor='mm')
+        rr(d,(600,y+100,940,y+400),(13,26,52),outline=GREEN,r=18,w=3);d.text((770,y+130),'BACKUP',font=F(26,'ExtraBold'),fill=GREEN,anchor='mm')
+        cnt=int(6*ease((lt-.4)/(dur*.6)))
+        for i in range(6):
+            r_,c_=divmod(i,3);fx=170+c_*100;fy=y+170+r_*110;file_icon(d,fx,fy,56,BLUE);bx=630+c_*100
+            if i<cnt: file_icon(d,bx,fy,56,GREEN)
+            else: rr(d,(bx,fy,bx+56,fy+67),(20,34,66),outline=(44,60,100),r=8,w=2)
+        d.line((490,y+250,590,y+250),fill=LINE,width=4)
+        for i in range(5):
+            ph=(t*0.9+i/5)%1;px=495+ph*90;d.ellipse((px-6,y+250-6,px+6,y+250+6),fill=GREEN)
+        if cnt>=6: rr(d,(300,y+430,780,y+480),(18,70,60),outline=GREEN,r=16,w=2);d.text((540,y+455),'COPIA GUARDADA',font=F(28,'ExtraBold'),fill=GREEN,anchor='mm')
+        e2=ease((lt-dur*.5)/.5)
+        if e2>0:
+            yy=int(y+540+(1-e2)*40);rr(d,(100,yy,980,yy+150),(13,26,52),outline=LINE,r=22,w=2);d.text((540,yy+50),'ES COMO UNA FOTO',font=F(40,'ExtraBold'),fill=WHITE,anchor='mm');d.text((540,yy+105),'DE TU SERVIDOR EN UN MOMENTO',font=F(28,'Bold'),fill=GRAY,anchor='mm')
+        if L: subtitle(d,L['who'],L['disp'],1480)
+    elif sk=='g2':
+        diag_title(d);e=ease(lt/.5);y=int(500+(1-e)*50);dur=max(1,s['ls'][0]['d'])
+        rr(d,(100,y,980,y+420),CARD,outline=(46,80,150),r=24,w=3);d.text((140,y+42),'LÍNEA DE TIEMPO',font=F(36,'ExtraBold'),fill=WHITE,anchor='lm')
+        ly=y+230;d.line((150,ly,930,ly),fill=(44,60,100),width=6)
+        for x_,nm in ((250,'COPIA 1'),(450,'COPIA 2'),(650,'COPIA 3')):
+            d.ellipse((x_-18,ly-18,x_+18,ly+18),fill=GREEN);d.text((x_,ly+55),nm,font=F(22,'ExtraBold'),fill=GREEN,anchor='mm')
+        if ease((lt-dur*.3)/.3)>0: d.ellipse((830,ly-20,870,ly+20),fill=ORANGE);d.text((850,ly+55),'ERROR',font=F(22,'ExtraBold'),fill=ORANGE,anchor='mm')
+        er=ease((lt-dur*.55)/.35)
+        if er>0:
+            xe=850+(650-850)*er;d.line((850,ly-50,xe,ly-50),fill=GREEN,width=6);d.polygon([(xe-2,ly-50),(xe+16,ly-62),(xe+16,ly-38)],fill=GREEN);d.text((750,ly-90),'VOLVÉS A ESTE PUNTO',font=F(24,'ExtraBold'),fill=GREEN,anchor='mm')
+        d.text((540,y+395),'EJEMPLO ILUSTRATIVO',font=F(20,'Bold'),fill=GRAY,anchor='mm')
+        rest=lt>dur*.8;cc=GREEN if rest else ORANGE
+        rr(d,(100,y+460,980,y+640),CARD,outline=cc,r=24,w=3);d.text((140,y+505),'MUNDO',font=F(34,'ExtraBold'),fill=cc,anchor='lm');d.text((540,y+575),'RESTAURADO' if rest else 'DAÑADO',font=F(70,'ExtraBold'),fill=cc,anchor='mm')
+        if L: subtitle(d,L['who'],L['disp'],1480)
+    elif sk=='g3':
+        diag_title(d);e=ease(lt/.5);y=int(500+(1-e)*50);dur=max(1,s['ls'][0]['d'])
+        for i,(a_,b_,col) in enumerate((('COPIA RECIENTE','EN EL SERVIDOR',BLUE),('COPIA ANTERIOR','EN EL SERVIDOR',BLUE),('COPIA EXTERNA','EN OTRO LUGAR',GREEN))):
+            e2=ease((lt-.3-i*dur*.2)/.4)
+            if e2<=0: continue
+            yy=int(y+i*150+(1-e2)*40);rr(d,(100,yy,980,yy+130),CARD,outline=col,r=22,w=3)
+            file_icon(d,140,yy+30,48,col);d.text((230,yy+48),a_,font=F(34,'ExtraBold'),fill=WHITE,anchor='lm');d.text((230,yy+92),b_,font=F(24,'Bold'),fill=GRAY,anchor='lm')
+            d.ellipse((880,yy+35,930,yy+85),outline=GREEN,width=4);d.line((893,yy+60,904,yy+72),fill=GREEN,width=5);d.line((904,yy+72,920,yy+48),fill=GREEN,width=5)
+        e3=ease((lt-dur*.65)/.4)
+        if e3>0:
+            yy=int(y+470+(1-e3)*40);rr(d,(100,yy,980,yy+170),(13,26,52),outline=GREEN,r=22,w=3);d.text((540,yy+50),'ANTES DE CONTRATAR, PREGUNTÁ:',font=F(30,'ExtraBold'),fill=GRAY,anchor='mm');d.text((540,yy+115),'¿OFRECEN BACKUPS?',font=F(46,'ExtraBold'),fill=WHITE,anchor='mm')
+        if L: subtitle(d,L['who'],L['disp'],1480)
+    elif sk=='cta':
+        e=ease(lt/.5);cta_card(d,int(380-(1-e)*40))
+        if L: subtitle(d,L['who'],L['disp'],1540)
