@@ -144,6 +144,14 @@
       "caption": "¿Wi-Fi o cable para jugar online? 🎮 El Wi-Fi viaja por el aire: paredes, distancia y otras redes pueden hacer que el ping varíe. El cable va directo al router y suele ser más estable. Si usás Wi-Fi, acercate al router. Y si el problema no es tu conexión, consultanos por WhatsApp o Discord. abybhost.online #AByBHost #Ping #WiFiVsCable #ServidoresDeJuegos #Gamers",
       "comment": "¿Jugás por Wi-Fi o por cable? Contanos 👇",
       "instagram": "2026-12-02T10:00:00-03:00"
+    },
+    {
+      "id": "datacenter_cerca",
+      "video": "AByB_Host_datacenter_cerca.mp4",
+      "enabled": true,
+      "caption": "¿Dónde está tu servidor? 🌎 Tus datos viajan hasta el servidor y vuelven: cuanta más distancia, más tarda la respuesta. Un servidor cerca de tus jugadores suele darte menos ping. AByB Host es argentino: escribinos por WhatsApp o Discord y te ayudamos a elegir. abybhost.online #AByBHost #Ping #HostingArgentino #ServidoresDeJuegos #Gamers",
+      "comment": "¿Tu server está cerca o lejos de tus jugadores? Contanos 👇",
+      "instagram": "2026-12-02T18:00:00-03:00"
     }
   ]
 }
