@@ -1,0 +1,32 @@
+{
+  "posts": [
+    {
+      "id": "tps",
+      "video": "AByB_Host_TPS.mp4",
+      "enabled": true,
+      "caption": "¿Ping bajo y aun así hay lag? 🎮 Puede ser el TPS: las veces por segundo que el servidor actualiza el juego. Si el procesador no llega a tiempo, todo se siente lento. Contanos cuántos jugadores esperás y te ayudamos a elegir. abybhost.online #AByBHost #Minecraft #HostingArgentino #ServidoresDeJuegos #Lag",
+      "tiktok": "2026-12-03T10:00:00-03:00"
+    },
+    {
+      "id": "ddos",
+      "video": "AByB_Host_DDoS.mp4",
+      "enabled": true,
+      "caption": "¿Servidor encendido pero nadie puede entrar? 🎮 Puede ser un ataque DDoS: muchísimos dispositivos mandan tráfico falso y llenan la conexión. Antes de contratar un hosting, preguntá si filtra el tráfico malicioso. Consultanos qué incluye cada servicio por WhatsApp o Discord. abybhost.online #AByBHost #DDoS #HostingArgentino #ServidoresDeJuegos #Gamers",
+      "tiktok": "2026-12-03T18:00:00-03:00"
+    },
+    {
+      "id": "slots",
+      "video": "AByB_Host_Slots.mp4",
+      "enabled": true,
+      "caption": "¿Cuántos jugadores aguanta tu server? 🎮 Los slots son los lugares, pero cada jugador, mod y plugin suma RAM y CPU. Si los recursos no alcanzan, se traba antes de llenarse. Contanos cuántos jugadores esperás y te ayudamos a elegir. abybhost.online #AByBHost #Slots #HostingArgentino #ServidoresDeJuegos #Minecraft",
+      "tiktok": "2026-12-04T10:00:00-03:00"
+    },
+    {
+      "id": "backup",
+      "video": "AByB_Host_Backup.mp4",
+      "enabled": true,
+      "caption": "¿Tenés backup de tu servidor? 💾 Un backup es una copia de seguridad: si algo se rompe, restaurás y volvés a un punto donde todo andaba bien. Conviene tener varias copias y alguna en otro lugar. Antes de contratar, preguntá si ofrecen backups. abybhost.online #AByBHost #Backup #HostingArgentino #ServidoresDeJuegos #Gamers",
+      "tiktok": "2026-12-04T18:00:00-03:00"
+    }
+  ]
+}
