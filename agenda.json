@@ -152,6 +152,46 @@
       "caption": "¿Dónde está tu servidor? 🌎 Tus datos viajan hasta el servidor y vuelven: cuanta más distancia, más tarda la respuesta. Un servidor cerca de tus jugadores suele darte menos ping. AByB Host es argentino: escribinos por WhatsApp o Discord y te ayudamos a elegir. abybhost.online #AByBHost #Ping #HostingArgentino #ServidoresDeJuegos #Gamers",
       "comment": "¿Tu server está cerca o lejos de tus jugadores? Contanos 👇",
       "instagram": "2026-12-02T18:00:00-03:00"
+    },
+    {
+      "id": "puerto",
+      "video": "AByB_Host_puerto.mp4",
+      "enabled": true,
+      "caption": "¿Qué es un puerto en un servidor? 🚪 Es como una puerta numerada: cada juego usa la suya. Si el puerto está cerrado, los jugadores llegan pero no pueden entrar. Antes de culpar al juego, revisá el puerto. Si no sabés cómo abrirlo, escribinos por WhatsApp o Discord. abybhost.online #AByBHost #Puertos #HostingArgentino #ServidoresDeJuegos #Gamers",
+      "comment": "¿Alguna vez tu servidor estaba prendido y nadie podía entrar? Contanos 👇",
+      "instagram": "2026-12-03T10:00:00-03:00"
+    },
+    {
+      "id": "dns",
+      "video": "AByB_Host_dns.mp4",
+      "enabled": true,
+      "caption": "¿Qué es una IP y un DNS? 🌐 La IP es el número que identifica a tu servidor; el DNS es la agenda que traduce un nombre fácil a ese número. Así tus amigos entran con un nombre, sin memorizar nada. Escribinos por WhatsApp o Discord si querés ayuda. abybhost.online #AByBHost #DNS #HostingArgentino #ServidoresDeJuegos #Redes",
+      "comment": "¿Tus amigos entran por nombre o por IP? Contanos 👇",
+      "instagram": "2026-12-03T18:00:00-03:00"
+    },
+    {
+      "id": "ram",
+      "video": "AByB_Host_ram.mp4",
+      "enabled": true,
+      "caption": "¿RAM o CPU? ¿Qué se traba primero? 🧠 La RAM guarda lo que el servidor tiene abierto y el CPU hace los cálculos. Si falta RAM puede trabarse; si falta CPU se siente lento. Contanos qué querés correr y te ayudamos a elegir. abybhost.online #AByBHost #RAM #CPU #HostingArgentino #ServidoresDeJuegos",
+      "comment": "¿Qué le falta más a tu servidor: RAM o CPU? Contanos 👇",
+      "instagram": "2026-12-04T10:00:00-03:00"
+    },
+    {
+      "id": "reinicio",
+      "video": "AByB_Host_reinicio.mp4",
+      "enabled": true,
+      "caption": "¿Por qué ayuda reiniciar el servidor? 🔄 Con el tiempo acumula datos y procesos que ya no necesita. Al reiniciar arranca con memoria libre y suele andar más parejo. Avisá a los jugadores y guardá el mundo antes de hacerlo. Escribinos por WhatsApp o Discord. abybhost.online #AByBHost #Reiniciar #HostingArgentino #ServidoresDeJuegos #Gamers",
+      "comment": "¿Cada cuánto reiniciás tu servidor? Contanos 👇",
+      "instagram": "2026-12-04T18:00:00-03:00"
+    },
+    {
+      "id": "whitelist",
+      "video": "AByB_Host_whitelist.mp4",
+      "enabled": true,
+      "caption": "¿Cómo evitar que entre cualquiera a tu servidor? 🔒 La whitelist (lista blanca) deja entrar solo a los jugadores permitidos, y los permisos definen qué puede hacer cada uno. Poca gente con muchos permisos, el resto limitado. Escribinos por WhatsApp o Discord. abybhost.online #AByBHost #Whitelist #HostingArgentino #ServidoresDeJuegos #Seguridad",
+      "comment": "¿Tu servidor usa whitelist? Contanos 👇",
+      "instagram": "2026-12-05T10:00:00-03:00"
     }
   ]
 }
