@@ -62,6 +62,20 @@
       "enabled": true,
       "caption": "¿Cómo evitar que entre cualquiera a tu servidor? 🔒 La whitelist (lista blanca) deja entrar solo a los jugadores permitidos, y los permisos definen qué puede hacer cada uno. Poca gente con muchos permisos, el resto limitado. Escribinos por WhatsApp o Discord. abybhost.online #AByBHost #Whitelist #HostingArgentino #ServidoresDeJuegos #Seguridad",
       "tiktok": "2026-12-07T10:00:00-03:00"
+    },
+    {
+      "id": "mcver",
+      "video": "AByB_Host_mcver.mp4",
+      "enabled": true,
+      "caption": "¿Vanilla, Paper o Forge? 🎮 Vanilla es el servidor oficial de Minecraft, Paper está más optimizado y acepta plugins, y Forge permite mods. Primero decidí qué querés jugar y después elegí la versión. Contanos y te ayudamos por WhatsApp o Discord. abybhost.online #AByBHost #Minecraft #HostingArgentino #ServidoresDeJuegos #Gamers",
+      "tiktok": "2026-12-07T18:00:00-03:00"
+    },
+    {
+      "id": "bots",
+      "video": "AByB_Host_bots.mp4",
+      "enabled": true,
+      "caption": "¿Por qué tu bot de Discord se apaga? 🤖 Un bot es un programa: si tu computadora se apaga, se desconecta. En un hosting el programa corre en un servidor que sigue encendido. Escribinos por WhatsApp o Discord. abybhost.online #AByBHost #Discord #BotsDeDiscord #HostingArgentino #Gamers",
+      "tiktok": "2026-12-08T10:00:00-03:00"
     }
   ]
 }
