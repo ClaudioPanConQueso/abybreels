@@ -76,6 +76,20 @@
       "enabled": true,
       "caption": "¿Por qué tu bot de Discord se apaga? 🤖 Un bot es un programa: si tu computadora se apaga, se desconecta. En un hosting el programa corre en un servidor que sigue encendido. Escribinos por WhatsApp o Discord. abybhost.online #AByBHost #Discord #BotsDeDiscord #HostingArgentino #Gamers",
       "tiktok": "2026-12-08T10:00:00-03:00"
+    },
+    {
+      "id": "modsplug",
+      "video": "AByB_Host_modsplug.mp4",
+      "enabled": true,
+      "caption": "¿Mods o plugins? 🧩 Los plugins suman funciones al servidor, como comandos, tiendas o protección. Los mods cambian el juego con bloques, objetos y criaturas nuevas. Contanos qué querés agregar y te ayudamos a elegir por WhatsApp o Discord. abybhost.online #AByBHost #Minecraft #Mods #HostingArgentino #ServidoresDeJuegos",
+      "tiktok": "2026-12-08T18:00:00-03:00"
+    },
+    {
+      "id": "consola",
+      "video": "AByB_Host_consola.mp4",
+      "enabled": true,
+      "caption": "¿Qué es la consola del servidor? 💻 Muestra lo que hace tu servidor: arranques, jugadores y errores. Además te deja escribir comandos sin programar. Antes de adivinar qué falló, mirá la consola. Escribinos por WhatsApp o Discord. abybhost.online #AByBHost #Consola #HostingArgentino #ServidoresDeJuegos #Gamers",
+      "tiktok": "2026-12-09T10:00:00-03:00"
     }
   ]
 }

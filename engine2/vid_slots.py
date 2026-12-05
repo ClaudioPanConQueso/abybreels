@@ -6,7 +6,7 @@ from scipy.signal import resample_poly, butter, sosfilt, fftconvolve
 
 W,H,FPS,SR=1080,1920,30,44100
 RIG=os.path.dirname(os.path.abspath(__file__));os.chdir(RIG)
-MUSIC=os.getenv('MUSIC',RIG+'/vaa.mp3');MUSIC_RMS=float(os.getenv('MUSIC_RMS','0.037'))
+MUSIC=os.getenv('MUSIC',RIG+'/vaa.mp3');MUSIC_RMS=float(os.getenv('MUSIC_RMS','0.0294'))
 OUT=sys.argv[1]
 PREVIEW=os.getenv('PREVIEW')=='1'
 @lru_cache(None)
