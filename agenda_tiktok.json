@@ -132,6 +132,20 @@
       "enabled": true,
       "caption": "¿Tu panel está bien protegido? 🔐 Usá una contraseña larga y única, y activá la verificación en dos pasos. Así, aunque alguien tenga tu contraseña, le falta el segundo paso. Nunca compartas tus códigos. Escribinos por WhatsApp o Discord. abybhost.online #AByBHost #Seguridad #2FA #HostingArgentino #Gamers",
       "tiktok": "2026-12-12T10:00:00-03:00"
+    },
+    {
+      "id": "jitter",
+      "video": "AByB_Host_jitter.mp4",
+      "enabled": true,
+      "caption": "¿Ping bueno pero el juego salta? 📉 Puede ser pérdida de paquetes, cuando algunos datos no llegan, o jitter, cuando el tiempo de llegada cambia. No alcanza con mirar solo el ping. Probá con cable y escribinos por WhatsApp o Discord. abybhost.online #AByBHost #Ping #Jitter #HostingArgentino #Gamers",
+      "tiktok": "2026-12-12T18:00:00-03:00"
+    },
+    {
+      "id": "pregen",
+      "video": "AByB_Host_pregen.mp4",
+      "enabled": true,
+      "caption": "¿Qué es pregenerar el mundo? 🗺️ Cuando alguien explora una zona nueva, el servidor tiene que crear ese terreno y eso gasta procesador. Pregenerarlo por adelantado hace la exploración más suave, aunque ocupa más espacio. Escribinos por WhatsApp o Discord. abybhost.online #AByBHost #Minecraft #Rendimiento #HostingArgentino #ServidoresDeJuegos",
+      "tiktok": "2026-12-13T10:00:00-03:00"
     }
   ]
 }
