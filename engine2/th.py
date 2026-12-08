@@ -20,13 +20,13 @@ def srv_icon(d,cx,cy,col=GREEN,lab='SERVIDOR'):
     d.text((cx,cy+92),lab,font=F(24,'Bold'),fill=GRAY,anchor='mm')
 def check(d,x,y,col=NAVY,s=1.0):
     d.line([(x-12*s,y),(x-3*s,y+9*s),(x+13*s,y-10*s)],fill=col,width=6)
-def res_card(d,y,name,label,frac,state,col=None):
+def res_card(d,y,name,label,frac,state,col=None,pct=True):
     col=col or (GREEN if frac<.5 else (YEL if frac<.8 else ORANGE))
     rr(d,(100,y,980,y+260),CARD,outline=col,r=24,w=3)
     d.text((140,y+44),name,font=F(34,'ExtraBold'),fill=col,anchor='lm');d.text((140,y+92),label,font=F(26,'Bold'),fill=GRAY,anchor='lm')
     rr(d,(140,y+125,940,y+175),(24,38,72),r=14)
     if frac>0.02: rr(d,(140,y+125,140+int(800*min(1,frac)),y+175),col,r=14)
-    d.text((940,y+210),state,font=F(40,'ExtraBold'),fill=col,anchor='rm');d.text((140,y+210),f'{int(frac*100)}%',font=F(40,'ExtraBold'),fill=WHITE,anchor='lm')
+    d.text((940,y+210),state,font=F(40,'ExtraBold'),fill=col,anchor='rm');pct and d.text((140,y+210),f'{int(frac*100)}%',font=F(40,'ExtraBold'),fill=WHITE,anchor='lm')
 def mem_grid(d,y,cnt,colfn,total=24):
     cs,gp=84,14;x0=(W-(8*cs+7*gp))//2
     for i in range(total):
@@ -38,3 +38,26 @@ def legend(d,y,items):
     n=len(items);step=880//n
     for j,(nm,col) in enumerate(items):
         xx=130+j*step;d.rounded_rectangle((xx,y+405,xx+22,y+427),5,fill=col);d.text((xx+34,y+416),nm,font=F(22,'Bold'),fill=GRAY,anchor='lm')
+
+def mkl(h1,d1,d2,d3,g1,g2,g3,r1,r2,cta):
+    spec=[('h1','AB','hookA',.15,h1),('h2','AB','hookB',1.0,'¿Por qué?'),('d1','OP','dial',.3,d1),('d2','AB','dial',.3,d2),('d3','OP','dial',.3,d3),('d4','AB','dial',.35,'Vení, te voy a mostrar algo.'),('g1','AB','g1',.4,g1),('g2','AB','g2',.4,g2),('g3','AB','g3',.4,g3),('r1','OP','res',.3,r1),('r2','AB','res',.4,r2),('c1','AB','cta',1.2,(cta+' En AByB Host, por WhatsApp o Discord.',cta+' En Abyb Host, por Guasap o Discord.'))]
+    out=[]
+    for i,w,sc,h,t in spec:
+        di,sa=(t,t) if isinstance(t,str) else t
+        out.append(dict(id=i,who=w,scene=sc,disp=di,say=sa,hold=h))
+    return out
+def feat(d,y,lt,dur,title,sub,col,letter,items,ro,rc):
+    gcard(d,y,title,sub,col,(46,80,150))
+    rr(d,(140,y+110,360,y+330),(24,38,72),outline=col,r=22,w=3);d.text((250,y+222),letter,font=F(130,'ExtraBold'),fill=col,anchor='mm')
+    for i,tx in enumerate(items):
+        yy=y+105+i*115
+        if lt>0.4+i*0.7:
+            rr(d,(400,yy,940,yy+95),(13,26,52),outline=col,r=16,w=2);dot(d,438,yy+47,col,12);d.text((470,yy+47),tx,font=F(30,'Bold'),fill=WHITE,anchor='lm')
+    readout(d,y,ro,rc,ease((lt-2.6)/(dur*.3)))
+def chunkgrid(d,cx,cy,r,col):
+    cs,gp=38,4
+    for i in range(-4,5):
+        for j in range(-4,5):
+            x=cx+i*(cs+gp);yy=cy+j*(cs+gp);on=max(abs(i),abs(j))<=r
+            rr(d,(x-cs//2,yy-cs//2,x+cs//2,yy+cs//2),tuple(int(v*.55) for v in col) if on else (20,32,62),outline=col if on else (36,52,90),r=6,w=2)
+    dot(d,cx,cy,WHITE,11,col)

@@ -90,6 +90,48 @@
       "enabled": true,
       "caption": "¿Qué es la consola del servidor? 💻 Muestra lo que hace tu servidor: arranques, jugadores y errores. Además te deja escribir comandos sin programar. Antes de adivinar qué falló, mirá la consola. Escribinos por WhatsApp o Discord. abybhost.online #AByBHost #Consola #HostingArgentino #ServidoresDeJuegos #Gamers",
       "tiktok": "2026-12-09T10:00:00-03:00"
+    },
+    {
+      "id": "ssd",
+      "video": "AByB_Host_ssd.mp4",
+      "enabled": true,
+      "caption": "¿SSD o disco común? 💾 Un disco común tiene piezas que giran; un SSD no, y lee y guarda datos mucho más rápido. En un servidor eso ayuda a cargar el mundo y a guardar con menos esperas. Escribinos por WhatsApp o Discord. abybhost.online #AByBHost #SSD #HostingArgentino #ServidoresDeJuegos #Gamers",
+      "tiktok": "2026-12-09T18:00:00-03:00"
+    },
+    {
+      "id": "latvel",
+      "video": "AByB_Host_latvel.mp4",
+      "enabled": true,
+      "caption": "¿Mucha velocidad y mucho ping? 📶 La velocidad es cuántos datos pasan por segundo; la latencia es cuánto tarda un mensaje en ir y volver. Una ruta ancha no acorta el viaje. Un servidor cerca de tus jugadores suele darte menos ping. abybhost.online #AByBHost #Ping #Latencia #HostingArgentino #Gamers",
+      "tiktok": "2026-12-10T10:00:00-03:00"
+    },
+    {
+      "id": "firewall",
+      "video": "AByB_Host_firewall.mp4",
+      "enabled": true,
+      "caption": "¿Qué es un firewall? 🛡️ Es un filtro que revisa cada conexión: permite lo que necesitás y bloquea lo que no. Es una capa más de protección, no la única. Si querés un servidor mejor protegido, escribinos por WhatsApp o Discord. abybhost.online #AByBHost #Firewall #HostingArgentino #ServidoresDeJuegos #Seguridad",
+      "tiktok": "2026-12-10T18:00:00-03:00"
+    },
+    {
+      "id": "render",
+      "video": "AByB_Host_render.mp4",
+      "enabled": true,
+      "caption": "¿Qué es la distancia de visión? 👀 Cada jugador hace que el servidor cargue el terreno a su alrededor. Con más distancia, más recursos. Si la bajás de a poco, el servidor trabaja menos y los jugadores ven menos lejos. Escribinos por WhatsApp o Discord. abybhost.online #AByBHost #Minecraft #Rendimiento #HostingArgentino #ServidoresDeJuegos",
+      "tiktok": "2026-12-11T10:00:00-03:00"
+    },
+    {
+      "id": "update",
+      "video": "AByB_Host_update.mp4",
+      "enabled": true,
+      "caption": "¿Conviene actualizar el servidor? 🔄 Las actualizaciones traen correcciones y parches de seguridad, pero un plugin o mod puede no estar listo. Hacé un backup primero y probá todo después. Escribinos por WhatsApp o Discord. abybhost.online #AByBHost #Backup #Actualizar #HostingArgentino #ServidoresDeJuegos",
+      "tiktok": "2026-12-11T18:00:00-03:00"
+    },
+    {
+      "id": "pass2fa",
+      "video": "AByB_Host_pass2fa.mp4",
+      "enabled": true,
+      "caption": "¿Tu panel está bien protegido? 🔐 Usá una contraseña larga y única, y activá la verificación en dos pasos. Así, aunque alguien tenga tu contraseña, le falta el segundo paso. Nunca compartas tus códigos. Escribinos por WhatsApp o Discord. abybhost.online #AByBHost #Seguridad #2FA #HostingArgentino #Gamers",
+      "tiktok": "2026-12-12T10:00:00-03:00"
     }
   ]
 }
