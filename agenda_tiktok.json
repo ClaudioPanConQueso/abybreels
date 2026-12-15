@@ -146,6 +146,55 @@
       "enabled": true,
       "caption": "¿Qué es pregenerar el mundo? 🗺️ Cuando alguien explora una zona nueva, el servidor tiene que crear ese terreno y eso gasta procesador. Pregenerarlo por adelantado hace la exploración más suave, aunque ocupa más espacio. Escribinos por WhatsApp o Discord. abybhost.online #AByBHost #Minecraft #Rendimiento #HostingArgentino #ServidoresDeJuegos",
       "tiktok": "2026-12-13T10:00:00-03:00"
+    },
+    {
+      "id": "exiled",
+      "video": "AByB_Host_exiled.mp4",
+      "enabled": true,
+      "caption": "¿Qué es Exiled en SCP:SL? 🧩 Es un framework de plugins de código abierto: avisa a los plugins cuando pasa algo en el juego, pero por sí solo casi no cambia nada. Plugins y mapas en marketplace.abybhost.online. Hosting en abybhost.online #AByBHost #SCPSL #Exiled #Plugins #HostingArgentino",
+      "tiktok": "2026-12-16T09:00:00-03:00"
+    },
+    {
+      "id": "carpeta",
+      "video": "AByB_Host_carpeta.mp4",
+      "enabled": true,
+      "caption": "¿Dónde van los plugins de SCP:SL? 📁 Con Exiled, los archivos .dll van en la carpeta EXILED/Plugins, junto a la carpeta del juego. Después, reload plugins los carga sin reiniciar. Plugins y mapas en marketplace.abybhost.online. Hosting en abybhost.online #AByBHost #SCPSL #Exiled #Plugins #HostingArgentino",
+      "tiktok": "2026-12-17T09:00:00-03:00"
+    },
+    {
+      "id": "versiones",
+      "video": "AByB_Host_versiones.mp4",
+      "enabled": true,
+      "caption": "¿Por qué falla mi plugin? ⚠️ Un plugin se hace para una versión del juego y de Exiled; si cambia alguna, puede fallar. Mirá siempre la versión que indica cada recurso. Plugins y mapas en marketplace.abybhost.online. Hosting en abybhost.online #AByBHost #SCPSL #Plugins #Exiled #HostingArgentino",
+      "tiktok": "2026-12-18T09:00:00-03:00"
+    },
+    {
+      "id": "confianza",
+      "video": "AByB_Host_confianza.mp4",
+      "enabled": true,
+      "caption": "¿Es seguro descargar un plugin? 🔍 Un plugin es código que corre en tu servidor: revisá quién lo publica, de dónde lo bajás y probalo primero en un servidor de prueba. Plugins y mapas en marketplace.abybhost.online. Hosting en abybhost.online #AByBHost #SCPSL #Plugins #Seguridad #HostingArgentino",
+      "tiktok": "2026-12-19T09:00:00-03:00"
+    },
+    {
+      "id": "schematics",
+      "video": "AByB_Host_schematics.mp4",
+      "enabled": true,
+      "caption": "¿Qué es un schematic en SCP:SL? 🗺️ Los schematics suman objetos y estructuras al mapa; los mapas y salas personalizadas cambian el lugar donde se juega. Encontrá ambos en marketplace.abybhost.online. Hosting en abybhost.online #AByBHost #SCPSL #Schematics #Mapas #HostingArgentino",
+      "tiktok": "2026-12-20T09:00:00-03:00"
+    },
+    {
+      "id": "publicar",
+      "video": "AByB_Host_publicar.mp4",
+      "enabled": true,
+      "caption": "¿Hacés plugins o mapas para SCP:SL? 🚀 Creá una cuenta, subí tu recurso con su versión y descripción, y sale publicado cuando el equipo lo revisa. Publicá en marketplace.abybhost.online. Hosting en abybhost.online #AByBHost #SCPSL #Marketplace #Plugins #HostingArgentino",
+      "tiktok": "2026-12-21T09:00:00-03:00"
+    },
+    {
+      "id": "hostscpsl",
+      "video": "AByB_Host_hostscpsl.mp4",
+      "enabled": true,
+      "caption": "¿Dónde hostear tu servidor de SCP:SL? 🖥️ Necesita núcleos y RAM. En AByB Host hay planes de 2 a 3 GB con 4 núcleos, panel Pterodactyl y FTP, desde $2.900 ARS/mes. Plugins en marketplace.abybhost.online. Hosting en abybhost.online. Confirmá precio y disponibilidad antes de pagar #AByBHost #SCPSL #Hosting #Argentina #Plugins",
+      "tiktok": "2026-12-22T09:00:00-03:00"
     }
   ]
 }

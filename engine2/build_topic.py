@@ -41,4 +41,5 @@ comp='''    if sk=='hookA':
         if L: subtitle(d,L['who'],L['disp'],1480)
 '''
 s=s[:a]+comp+s[b:]
+s=s.replace("cta_card(d,int(380-(1-e)*40))","(cta_card_market if CTA_MARKET else cta_card)(d,int(380-(1-e)*40))")
 open('vid_topic.py','w').write(s)

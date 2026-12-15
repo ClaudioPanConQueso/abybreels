@@ -273,7 +273,7 @@ def compose(f):
         {'g1':G1,'g2':G2,'g3':G3}[sk](d,y,lt,dur)
         if L: subtitle(d,L['who'],L['disp'],1480)
     elif sk=='cta':
-        e=ease(lt/.5);cta_card(d,int(380-(1-e)*40))
+        e=ease(lt/.5);(cta_card_market if CTA_MARKET else cta_card)(d,int(380-(1-e)*40))
         if L: subtitle(d,L['who'],L['disp'],1540)
     # barra de progreso
     d.rounded_rectangle((90,1850,990,1858),4,fill=(30,42,80));d.rounded_rectangle((90,1850,90+int(900*t/T),1858),4,fill=GREEN)

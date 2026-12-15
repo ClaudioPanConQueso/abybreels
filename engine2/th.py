@@ -40,10 +40,10 @@ def legend(d,y,items):
         xx=130+j*step;d.rounded_rectangle((xx,y+405,xx+22,y+427),5,fill=col);d.text((xx+34,y+416),nm,font=F(22,'Bold'),fill=GRAY,anchor='lm')
 
 def mkl(h1,d1,d2,d3,g1,g2,g3,r1,r2,cta):
-    spec=[('h1','AB','hookA',.15,h1),('h2','AB','hookB',1.0,'¿Por qué?'),('d1','OP','dial',.3,d1),('d2','AB','dial',.3,d2),('d3','OP','dial',.3,d3),('d4','AB','dial',.35,'Vení, te voy a mostrar algo.'),('g1','AB','g1',.4,g1),('g2','AB','g2',.4,g2),('g3','AB','g3',.4,g3),('r1','OP','res',.3,r1),('r2','AB','res',.4,r2),('c1','AB','cta',1.2,(cta+' En AByB Host, por WhatsApp o Discord.',cta+' En Abyb Host, por Guasap o Discord.'))]
+    spec=[('h1','AB','hookA',.15,h1),('h2','AB','hookB',1.0,'¿Por qué?'),('d1','OP','dial',.3,d1),('d2','AB','dial',.3,d2),('d3','OP','dial',.3,d3),('d4','AB','dial',.35,'Vení, te voy a mostrar algo.'),('g1','AB','g1',.4,g1),('g2','AB','g2',.4,g2),('g3','AB','g3',.4,g3),('r1','OP','res',.3,r1),('r2','AB','res',.4,r2),('c1','AB','cta',1.2,(cta if isinstance(cta,tuple) else (cta+' En AByB Host, por WhatsApp o Discord.',cta+' En Abyb Host, por Guasap o Discord.')))]
     out=[]
     for i,w,sc,h,t in spec:
-        di,sa=(t,t) if isinstance(t,str) else t
+        di,sa=(t,sayfix(t)) if isinstance(t,str) else t
         out.append(dict(id=i,who=w,scene=sc,disp=di,say=sa,hold=h))
     return out
 def feat(d,y,lt,dur,title,sub,col,letter,items,ro,rc):
@@ -61,3 +61,22 @@ def chunkgrid(d,cx,cy,r,col):
             x=cx+i*(cs+gp);yy=cy+j*(cs+gp);on=max(abs(i),abs(j))<=r
             rr(d,(x-cs//2,yy-cs//2,x+cs//2,yy+cs//2),tuple(int(v*.55) for v in col) if on else (20,32,62),outline=col if on else (36,52,90),r=6,w=2)
     dot(d,cx,cy,WHITE,11,col)
+
+SAYMAP=[('marketplace.abybhost.online','márketples punto Abyb Host punto online'),('abybhost.online','Abyb Host punto online'),('SCP:SL','Ese Ce Pe Ese Ele'),('Exiled','Exáiled'),('EXILED','Exáiled'),('Plugins','Plagins'),('plugins','plagins'),('Plugin','Plagin'),('plugin','plagin'),('schematics','squemátics'),('schematic','squemátic'),('framework','fréimuork'),('marketplace','márketples'),('reload','ríload'),('.dll','punto de ele ele'),('FTP','Efe Te Pe'),('RAM','Rám'),('CPU','Ce Pe U'),('AByB Host','Abyb Host'),('publisher','páblisher'),('Pterodactyl','Terodáctil')]
+def sayfix(t):
+    for a,b in SAYMAP: t=t.replace(a,b)
+    return t
+MKT_CTA=('Plugins y mapas en marketplace.abybhost.online. Hosting en abybhost.online.','Plagins y mapas en márketples punto Abyb Host punto online. Hosting en Abyb Host punto online.')
+CTA_MARKET=False
+def cta_card_market(d,y):
+    rr(d,(90,y,990,y+520),(13,26,52),outline=GREEN,r=28,w=3)
+    d.text((540,y+75),'PLUGINS Y MAPAS',font=F(60,'ExtraBold'),fill=WHITE,anchor='mm');d.text((540,y+145),'PARA SCP:SL',font=F(60,'ExtraBold'),fill=GREEN,anchor='mm')
+    rr(d,(120,y+205,960,y+295),(44,55,138),outline=(71,229,160),r=22,w=3);d.text((540,y+250),'marketplace.abybhost.online',font=F(38,'ExtraBold'),fill=WHITE,anchor='mm')
+    d.text((540,y+345),'HOSTING EN',font=F(26,'Bold'),fill=GRAY,anchor='mm');d.text((540,y+405),'abybhost.online',font=F(60,'ExtraBold'),fill=GREEN,anchor='mm')
+    d.text((540,y+475),'ARGENTINA · COMUNIDAD SCP:SL',font=F(24,'Bold'),fill=GRAY,anchor='mm')
+def chip(d,x0,y0,x1,y1,col,t1,t2=None,s1=30):
+    rr(d,(x0,y0,x1,y1),(13,26,52),outline=col,r=16,w=3)
+    if t2: d.text(((x0+x1)//2,y0+(y1-y0)//2-18),t1,font=F(s1,'ExtraBold'),fill=col,anchor='mm');d.text(((x0+x1)//2,y0+(y1-y0)//2+22),t2,font=F(24,'Bold'),fill=WHITE,anchor='mm')
+    else: d.text(((x0+x1)//2,(y0+y1)//2),t1,font=F(s1,'Bold'),fill=WHITE,anchor='mm')
+def arrow(d,x0,x1,y,col):
+    d.line((x0,y,x1-14,y),fill=col,width=5);d.polygon([(x1,y),(x1-16,y-11),(x1-16,y+11)],fill=col)
