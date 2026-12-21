@@ -80,3 +80,12 @@ def chip(d,x0,y0,x1,y1,col,t1,t2=None,s1=30):
     else: d.text(((x0+x1)//2,(y0+y1)//2),t1,font=F(s1,'Bold'),fill=WHITE,anchor='mm')
 def arrow(d,x0,x1,y,col):
     d.line((x0,y,x1-14,y),fill=col,width=5);d.polygon([(x1,y),(x1-16,y-11),(x1-16,y+11)],fill=col)
+SAYMAP=[('config_remoteadmin.txt','el archivo config remote admin'),('SFTP','Ese Efe Te Pe'),('FileZilla','Fáilsila'),('WinSCP','Uin Ese Ce Pe'),('LabAPI','Lab Ei Pi Ai'),('Northwood','Nórzuud'),('setgroup','set grup'),('Remote Admin','Rimóut Admin'),('owner','óuner'),('exception','excepción'),('backup','bákap'),('Publisher','páblisher'),('Plugin','Plagin')]+SAYMAP
+def term2(d,y,lines,lt,t0=0.5,step=0.9,hl=None):
+    rr(d,(140,y+100,940,y+430),(6,12,26),outline=(60,90,150),r=16,w=2)
+    for k in range(3): dot(d,170+k*30,y+125,(60,90,150),7)
+    for i,(tx,col) in enumerate(lines):
+        yy=y+175+i*80
+        if lt>t0+i*step:
+            if hl==i: rr(d,(155,yy-30,925,yy+30),(50,24,20),outline=ORANGE,r=10,w=2)
+            d.text((175,yy),tx,font=F(28,'Bold'),fill=col,anchor='lm')

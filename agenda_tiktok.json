@@ -195,6 +195,55 @@
       "enabled": true,
       "caption": "¿Dónde hostear tu servidor de SCP:SL? 🖥️ Necesita núcleos y RAM. En AByB Host hay planes de 2 a 3 GB con 4 núcleos, panel Pterodactyl y FTP, desde $2.900 ARS/mes. Plugins en marketplace.abybhost.online. Hosting en abybhost.online. Confirmá precio y disponibilidad antes de pagar #AByBHost #SCPSL #Hosting #Argentina #Plugins",
       "tiktok": "2026-12-22T09:00:00-03:00"
+    },
+    {
+      "id": "labapi",
+      "video": "AByB_Host_labapi.mp4",
+      "enabled": true,
+      "caption": "¿Qué es LabAPI en SCP:SL? 🧰 Es el sistema oficial de plugins creado por Northwood: viene incluido con los servidores dedicados y ofrece eventos y herramientas para crear plugins. Plugins y mapas en marketplace.abybhost.online. Hosting en abybhost.online #AByBHost #SCPSL #LabAPI #Plugins #HostingArgentino",
+      "tiktok": "2026-12-23T09:00:00-03:00"
+    },
+    {
+      "id": "exiledvslab",
+      "video": "AByB_Host_exiledvslab.mp4",
+      "enabled": true,
+      "caption": "¿Exiled o LabAPI? ⚖️ LabAPI es el oficial y viene incluido; Exiled es un framework de la comunidad que se instala aparte. Cada plugin se hace para uno: revisá cuál usa antes de descargarlo. Plugins y mapas en marketplace.abybhost.online. Hosting en abybhost.online #AByBHost #SCPSL #Exiled #LabAPI #HostingArgentino",
+      "tiktok": "2026-12-24T09:00:00-03:00"
+    },
+    {
+      "id": "sftp",
+      "video": "AByB_Host_sftp.mp4",
+      "enabled": true,
+      "caption": "¿Cómo subo archivos a mi servidor? 📤 Desde el panel podés subir y editar archivos; para muchos archivos usá SFTP con FileZilla o WinSCP, con las mismas credenciales del panel. Hacé un backup antes de subir plugins o mapas. Plugins y mapas en marketplace.abybhost.online. Hosting en abybhost.online #AByBHost #SFTP #Pterodactyl #SCPSL #HostingArgentino",
+      "tiktok": "2026-12-25T09:00:00-03:00"
+    },
+    {
+      "id": "muchosplug",
+      "video": "AByB_Host_muchosplug.mp4",
+      "enabled": true,
+      "caption": "¿Cuántos plugins aguanta tu servidor? 📊 No hay una cifra fija: depende de los jugadores, los plugins y la versión. Sumalos de a uno y medí el consumo para saber cuál pesa más. Plugins y mapas en marketplace.abybhost.online. Hosting en abybhost.online #AByBHost #SCPSL #Plugins #Rendimiento #HostingArgentino",
+      "tiktok": "2026-12-26T09:00:00-03:00"
+    },
+    {
+      "id": "errorconsola",
+      "video": "AByB_Host_errorconsola.mp4",
+      "enabled": true,
+      "caption": "¿Cómo leer un error en la consola? 🔎 Buscá la línea con la palabra error: suele nombrar el plugin o el archivo que falla. Sacá ese plugin, reiniciá y fijate si desaparece. Plugins y mapas en marketplace.abybhost.online. Hosting en abybhost.online #AByBHost #SCPSL #Consola #Plugins #HostingArgentino",
+      "tiktok": "2026-12-27T09:00:00-03:00"
+    },
+    {
+      "id": "buscarmkt",
+      "video": "AByB_Host_buscarmkt.mp4",
+      "enabled": true,
+      "caption": "¿Cómo elegir un plugin o mapa? 🛒 Elegí la categoría, abrí la ficha y revisá quién lo publica, la versión del recurso y la del juego. Probalo en un servidor de pruebas antes de usarlo. Plugins y mapas en marketplace.abybhost.online. Hosting en abybhost.online #AByBHost #SCPSL #Marketplace #Plugins #HostingArgentino",
+      "tiktok": "2026-12-28T09:00:00-03:00"
+    },
+    {
+      "id": "roles",
+      "video": "AByB_Host_roles.mp4",
+      "enabled": true,
+      "caption": "¿Quién debería ser admin en tu servidor? 🛡️ En SCP:SL los roles y permisos se definen en config_remoteadmin.txt. El rol owner es solo para quien debe controlar todo; hacé una copia del archivo antes de editarlo. Plugins y mapas en marketplace.abybhost.online. Hosting en abybhost.online #AByBHost #SCPSL #Admin #Seguridad #HostingArgentino",
+      "tiktok": "2026-12-29T09:00:00-03:00"
     }
   ]
 }
